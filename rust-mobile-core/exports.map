@@ -1,0 +1,6 @@
+{
+  global:
+    Java_com_openvision_dvr_RustNativeCore_*;
+  local:
+    *;
+};

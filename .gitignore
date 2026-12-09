@@ -1,0 +1,21 @@
+# Build & packaging outputs
+android/build/
+dist/
+rust-mobile-core/target/
+android/lib/*/libopenvision_rust.so
+!android/lib/**/libt2u.so
+
+# Packages & signing keys
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
